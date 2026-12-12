@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Interactive Monthly Maintenance & Rental Report Switcher
   const reportData = {
     land: {
-      image: 'assets/hyderabad-land.jpg',
+      image: 'hyderabad-land.jpg',
       alt: 'Fenced agricultural land and mango orchard maintained near Hyderabad',
       geo: '17.3616° N, 78.2689° E • Shankarpally Belt, Hyd',
       title: '2.5-Acre Mango Orchard & Open Land',
@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
       metric3Value: '₹6,500 / mo'
     },
     farmhouse: {
-      image: 'assets/hyderabad-farmhouse.jpg',
+      image: 'hyderabad-farmhouse.jpg',
       alt: 'Luxury Hyderabad farmhouse with manicured lawn and pool maintained for NRI owner',
       geo: '17.3348° N, 78.2996° E • Moinabad Farmhouse Zone',
       title: '1-Acre Weekend Farmhouse & Pool Villa',
@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
       metric3Value: '₹91,500'
     },
     guesthouse: {
-      image: 'assets/hyderabad-guesthouse.jpg',
+      image: 'hyderabad-guesthouse.jpg',
       alt: 'Serviced luxury guest house in Jubilee Hills Hyderabad',
       geo: '17.4326° N, 78.4071° E • Jubilee Hills, Hyderabad',
       title: '4-BHK Corporate Serviced Guest House',
